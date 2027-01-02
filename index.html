@@ -1,188 +1,359 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AP BETZ | Cricket Tips & Match Analysis</title>
-<meta name="description" content="AP BETZ - Cricket tips, match analysis, pitch reports and statistics. Join our Telegram channel.">
-<!-- Meta Pixel Code -->
+
+<title>Cricket Logic | For The Love Of The Game</title>
+<meta name="description" content="Cricket updates, match discussions, player statistics and cricket analysis. Join Cricket Logic on Telegram.">
+
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+
 fbq('init', '3288168384907906');
 fbq('track', 'PageView');
 </script>
+
 <noscript>
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=3288168384907906&ev=PageView&noscript=1"/>
 </noscript>
-<!-- End Meta Pixel Code -->
+<!-- END META PIXEL -->
+
 <style>
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
 body {
-  font-family: Arial, sans-serif;
-  background: linear-gradient(145deg,#050d18,#10263b,#071321);
-  color: white;
-  min-height: 100vh;
-  padding: 25px 16px;
-  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #041321;
+  color: #fff;
+  line-height: 1.6;
 }
+
 .container {
-  max-width: 480px;
-  margin: 30px auto;
-  padding: 30px 22px;
-  background: #101f30;
-  border: 1px solid #b18b37;
-  border-radius: 20px;
-  box-shadow: 0 12px 40px rgba(0,0,0,.5);
+  max-width: 850px;
+  margin: auto;
+  padding: 25px 20px 45px;
 }
-.logo {
-  font-size: 40px;
-  font-weight: 900;
-  color: #f6c744;
-  letter-spacing: 3px;
-}
-.tagline {
-  color: #d4b65c;
-  font-size: 12px;
-  letter-spacing: 1px;
-  margin-top: 12px;
-}
-h1 {
-  font-size: 27px;
-  line-height: 1.5;
-  margin: 32px 0 15px;
-}
-h1 span {
-  color: #f6c744;
-}
-.subtitle {
-  color: #d1dce5;
-  font-size: 16px;
-  line-height: 1.7;
-  margin-bottom: 25px;
-}
-.arrow {
-  font-size: 30px;
-  margin: 15px 0;
-}
-.features {
-  background: #192d41;
-  border: 1px solid #35485b;
-  border-radius: 15px;
-  padding: 22px 17px;
-  margin: 22px 0;
-  text-align: left;
-}
-.features h2 {
-  color: #f6c744;
-  font-size: 19px;
-  margin-bottom: 18px;
-  text-align: center;
-}
-.features p {
-  font-size: 15px;
-  line-height: 1.7;
-  margin: 15px 0;
-}
-.warning {
-  color: #f6c744;
-  font-size: 19px;
-  font-weight: bold;
-  line-height: 1.5;
-  margin: 27px 0 15px;
-}
-.join-text {
-  font-size: 17px;
-  font-weight: bold;
-  margin: 15px 0;
-}
-.join {
+
+header {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 13px;
+  padding: 25px 0 45px;
+}
+
+.logo {
+  width: 58px;
+  height: 58px;
+  border: 1px solid #35536b;
+  border-radius: 17px;
+  background: #102b40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 29px;
+}
+
+.brand {
+  font-size: 27px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.brand span {
+  color: #ffca28;
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at top, #123c58 0%, transparent 65%),
+    linear-gradient(145deg, #0d2b43, #071a2a 80%);
+  border: 1px solid #29465c;
+  border-radius: 35px;
+  padding: 45px 25px;
   text-align: center;
-  width: 85%;
-  margin: 22px auto;
-  background: #20a96b;
-  color: white;
+  box-shadow: 0 15px 45px rgba(0,0,0,.3);
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #55738a;
+  border-radius: 30px;
+  padding: 7px 19px;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #d9e7f2;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: clamp(34px, 8vw, 55px);
+  line-height: 1.12;
+  margin-bottom: 24px;
+  letter-spacing: -1.5px;
+}
+
+.yellow {
+  color: #ffca28;
+}
+
+.description {
+  font-size: 18px;
+  color: #c2d2df;
+  max-width: 570px;
+  margin: 0 auto 32px;
+  line-height: 1.8;
+}
+
+.join-btn {
+  display: block;
+  max-width: 480px;
+  margin: 0 auto;
+  background: linear-gradient(110deg, #00a9e5, #087ed0);
+  color: #fff;
   text-decoration: none;
-  padding: 19px 12px;
-  border-radius: 12px;
-  font-size: 19px;
-  font-weight: bold;
-  box-shadow: 0 5px 18px rgba(32,169,107,.25);
+  padding: 19px 15px;
+  border-radius: 19px;
+  font-size: 20px;
+  font-weight: 800;
+  box-shadow: 0 8px 28px rgba(0,166,230,.28);
+  transition: .25s;
+  animation: glow 2s infinite alternate;
 }
-.join:hover {
-  background: #168653;
+
+.join-btn:hover {
+  transform: translateY(-3px);
 }
-.note {
-  color: #aabac5;
-  font-size: 11px;
-  line-height: 1.7;
-  margin-top: 25px;
+
+@keyframes glow {
+  from {
+    box-shadow: 0 5px 18px rgba(0,166,230,.2);
+  }
+  to {
+    box-shadow: 0 5px 30px rgba(0,166,230,.55);
+  }
 }
-.footer {
-  color: #8196a5;
+
+.free {
+  margin-top: 19px;
+  color: #a9c1d1;
+  font-size: 15px;
+}
+
+.features {
+  display: grid;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.feature {
+  background: linear-gradient(120deg, #0c293d, #091d2d);
+  border: 1px solid #244257;
+  border-radius: 22px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.feature-icon {
+  font-size: 27px;
+}
+
+.feature h3 {
+  color: #ffca28;
+  font-size: 17px;
+  margin-bottom: 3px;
+}
+
+.feature p {
+  color: #b9cbd8;
+  font-size: 14px;
+}
+
+.bottom-cta {
+  margin-top: 35px;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.bottom-cta h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.bottom-cta p {
+  color: #b8cad8;
+  margin-bottom: 23px;
+}
+
+footer {
+  border-top: 1px solid #213b4d;
+  text-align: center;
+  margin-top: 35px;
+  padding-top: 25px;
+  color: #839baa;
   font-size: 12px;
-  margin-top: 25px;
+}
+
+@media(max-width:480px) {
+  .container {
+    padding: 15px 14px 35px;
+  }
+
+  header {
+    padding: 25px 0 38px;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .hero {
+    padding: 36px 18px;
+    border-radius: 29px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .join-btn {
+    font-size: 18px;
+  }
+
+  .feature {
+    padding: 18px;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <div class="container">
-  <div class="logo">AP BETZ</div>
-  <div class="tagline">
-    🏏 CRICKET • TIPS • ANALYSIS • STATS
-  </div>
-  <!-- TOP TELEGRAM BUTTON -->
-  <a class="join"
-     href="https://t.me/+zQ-QbCWh_JA0N2Jl"
+
+<header>
+  <div class="logo">🏏</div>
+  <div class="brand">CRICKET <span>LOGIC</span></div>
+</header>
+
+<section class="hero">
+
+  <div class="tag">FOR THE LOVE OF THE GAME</div>
+
+  <h1>
+    CRICKET IS<br>
+    <span class="yellow">MORE THAN A GAME.</span>
+  </h1>
+
+  <p class="description">
+    Cricket ki har update, har discussion aur har exciting
+    moment se jude raho. Join our cricket community
+    and enjoy the game!
+  </p>
+
+  <a class="join-btn"
+     href="https://t.me/YOUR_CHANNEL"
      target="_blank"
      rel="noopener noreferrer">
-    JOIN TELEGRAM NOW →
+     ✈️ JOIN OUR TELEGRAM
   </a>
-  <h1>
-    🏏 CRICKET TIPS &<br>
-    <span>MATCH ANALYSIS BASED WINS</span>
-  </h1>
-  <p class="subtitle">
-    CRICKET AP BETZ TELEGRAM<br>
-    AND STATS ON POINT
+
+  <p class="free">
+    Free to join · Cricket fans welcome
   </p>
-  <div class="arrow">👇</div>
-  <div class="features">
-    <h2>हमारे Telegram चैनल पर पाएं:</h2>
-    <p>🏏 UPCOMING MATCH TIPS</p>
-    <p>📊 टीम और खिलाड़ियों का DETAILED ANALYSIS</p>
-    <p>📈 PITCH REPORT और MATCH STATISTICS</p>
-    <p>🎯 BEFORE MATCH EXPERT PREDICTIONS</p>
-    <p>🔥 IPL, BBL, INTERNATIONAL CRICKET और अन्य लीग्स का ANALYSIS</p>
+
+</section>
+
+<section class="features">
+
+  <div class="feature">
+    <div class="feature-icon">🏏</div>
+    <div>
+      <h3>Cricket Updates</h3>
+      <p>Stay connected with the latest cricket news and updates.</p>
+    </div>
   </div>
-  <div class="warning">
-    DON'T FALL FOR ODDS TRAPS!
+
+  <div class="feature">
+    <div class="feature-icon">💬</div>
+    <div>
+      <h3>Match Discussions</h3>
+      <p>Join conversations with fellow cricket enthusiasts.</p>
+    </div>
   </div>
-  <div class="join-text">
-    JOIN OUR TELEGRAM TODAY 🏆
+
+  <div class="feature">
+    <div class="feature-icon">📊</div>
+    <div>
+      <h3>Match Analysis</h3>
+      <p>Explore team performances, player statistics and match insights.</p>
+    </div>
   </div>
-  <p class="note">
-    Disclaimer: Cricket predictions are not guaranteed.
-    All analysis is for informational and entertainment purposes.
-    No guaranteed winnings. Make responsible decisions.
+
+  <div class="feature">
+    <div class="feature-icon">🔥</div>
+    <div>
+      <h3>All Cricket Action</h3>
+      <p>IPL, BBL, International Cricket and much more.</p>
+    </div>
+  </div>
+
+</section>
+
+<section class="bottom-cta">
+
+  <h2>CRICKET LOVERS, THIS IS YOUR PLACE!</h2>
+
+  <p>
+    Join Cricket Logic and stay connected with the game.
   </p>
-  <div class="footer">
-    © 2026 AP BETZ | ALL RIGHTS RESERVED
-  </div>
+
+  <a class="join-btn"
+     href="https://t.me/YOUR_CHANNEL"
+     target="_blank"
+     rel="noopener noreferrer">
+     ✈️ JOIN CRICKET LOGIC
+  </a>
+
+</section>
+
+<footer>
+  <p>
+    Cricket Logic provides cricket-related information,
+    statistics and analysis for informational and
+    entertainment purposes. Match outcomes are unpredictable.
+  </p>
+
+  <p style="margin-top:12px">
+    © 2027 Cricket Logic. All rights reserved.
+  </p>
+</footer>
+
 </div>
+
 </body>
 </html>
